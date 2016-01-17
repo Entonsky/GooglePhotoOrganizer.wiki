@@ -10,7 +10,7 @@
 In details:
 * The program seek for photos and videos on your local drive in folders you selected,
 _For Example you have file C:\Family\2015-01-01BirgthDay\DSC0001.JPG_
-* Then the program seek photos in your google drive\Google photos folder (photos should be already uploaded). Your should enable Google photos folder on your google drive, before using the program [[Enabling-google-drive-photos-folder]].
+* Then the program seek photos in your google drive\Google photos folder (photos should be already uploaded). Your should [[Enabling-google-drive-photos-folder|alt=enable Google photos folder]] on your google drive, before using the program.
 _GoogleDrive\Gooogle Photos\DSC0001.JPG_
 * If same files (compared mainly by filename) exists, then files will move to the folder 
 
