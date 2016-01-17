@@ -5,13 +5,13 @@
 ## What this program doing?
 
 ### 1. This program organize you google photos on your google drive according to file structure on your disk
-[[https://github.com/Entonsky/GooglePhotoOrganizer/blob/master/Screenshot2.png|alt=Screenshot2]].<br>
+[[https://github.com/Entonsky/GooglePhotoOrganizer/blob/master/Screenshot2.png|alt=Screenshot2]].<br><br>
 In details:
 * The program seek for photos and videos on your local drive in folders you selected. **Add folders** to seek in main window.<br>
 _For example you have file C:\\**Family\2015-01-03BirthDay**\DSC0001.JPG on your local drive_
-* Then the program seek photos in your google drive\Google photos folder (photos should be already uploaded). Your should [enable google drive photos folder](Enabling-google-drive-photos-folder) on your google drive, before using the program.<br>
+* Then the program seek photos in your google drive\Google photos folder (photos should be already uploaded). Your should [[enable google drive photos folder|Enabling-google-drive-photos-folder]] on your google drive, before using the program.<br>
 _For example the file GoogleDrive\Gooogle Photos\DSC0001.JPG was on your google drive._
-* If same files, ([compared mainly by filename](File-comparision-algorithm)), exists, then files will moved to the folder like on your local drive.<br>
+* If same files, ([[compared mainly by filename|File-comparision-algorithm]]), exists, then files will moved to the folder like on your local drive.<br>
 _The file will moved to GoogleDrive\Google Photos\\**Family\2015-01-03BigthDay**\DSC0001.JPG._
 
 ### 2. The program creates albums with names of local drive folders on your Google photos<br>
