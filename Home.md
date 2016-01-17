@@ -1,4 +1,4 @@
-# Google photo organizer program
+# Google photo organizer
 
 [[https://github.com/Entonsky/GooglePhotoOrganizer/blob/master/Screenshot.png|alt=Screenshot]]
 
