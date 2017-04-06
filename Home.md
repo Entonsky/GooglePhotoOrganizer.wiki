@@ -1,3 +1,7 @@
+# PROBLEMS
+
+**Unfortunatelly Google disable support some elements of Picassa web API, which this application is based on [[https://developers.google.com/picasa-web/docs/3.0/releasenotes]]. So application currently does not work till Google create a new API.**
+
 # Google photo organizer
 
 [[https://github.com/Entonsky/GooglePhotoOrganizer/blob/master/Screenshot.png|alt=Screenshot]]
